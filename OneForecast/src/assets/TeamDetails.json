@@ -1,0 +1,12 @@
+[
+    {"source": "/TeamPhotos/Leo.jpg", "name": "Leo", "role": "Managing Director"},
+    {"source": "/TeamPhotos/Zephien.jpg", "name": "Zephien", "role": "GM Operations"},
+    {"source": "/TeamPhotos/Judie.jpg", "name": "Judie", "role": "Office Manager"},
+    {"source": "/TeamPhotos/Justin.jpg", "name": "Justin", "role": "Sr. Consultant"},
+    {"source": "/TeamPhotos/Ameeq.jpg", "name": "Ameeq", "role": "Sr. Software Engineer"},
+    {"source": "/TeamPhotos/Deepa.jpg", "name": "Deepa", "role": "Software Engineer"},
+    {"source": "/TeamPhotos/Bianca.jpg", "name": "Bianca", "role": "Industrial Engineer"},
+    {"source": "/TeamPhotos/Julie.jpg", "name": "Julie", "role": "Industrial Engineer"},
+    {"source": "/TeamPhotos/Goncalo.jpg", "name": "Goncalo", "role": "Industrial Engineer"}
+    
+]

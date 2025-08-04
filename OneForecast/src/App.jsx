@@ -12,12 +12,12 @@ function App() {
     <Router>
        <div className="flex flex-col min-h-screen">
       <Header />
-      <main className="flex-grow px-4 py-8">
+      <main className="flex-1 px-4">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
           <Route path="/contactus" element={<Contact />} />
-          <Route path="/aboutus" element={<About />} />
+          <Route path="/aboutus" className="flex flex-grow" element={<About />} />
         </Routes>
       </main>
       <Footer />
